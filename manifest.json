@@ -1,1 +1,9 @@
-{}
+{
+  "schema": "JV_MANIFEST_V1",
+  "job_id": "20270101182300000000000000000001",
+  "body_sha256": "44a188a2346a74c0cd329bec3846b4d48522f58d2fab294ad40a2b0371fa9ec9",
+  "seq": 1,
+  "issued_at": "2027-01-01T18:28:43+09:00",
+  "expires_at": "2027-01-01T19:28:43+09:00",
+  "signature": "ktp1SkfKkxMCtuqzNNRjXuexLz8EO0BSa/TOPNfOYAviOb1phZvGIdgrGQuqjXP76qi/eDgnnf2rALG59Mg1DA=="
+}
